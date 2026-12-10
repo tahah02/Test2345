@@ -1,0 +1,257 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="cfb5a9ae-5a4d-4b54-9d8c-0dd6dea5984f" name="11@DESKTOP-LF14EJ7 2026-12-10 18:09:35" runUser="DESKTOP-LF14EJ7\11" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-10T18:09:35.6991070+05:00" queuing="2026-12-10T18:09:35.6991072+05:00" start="2026-12-10T18:09:34.3128005+05:00" finish="2026-12-10T18:09:35.8192786+05:00" />
+  <TestSettings name="default" id="6b73bdee-f37a-4099-a0db-6941c7bb1677">
+    <Deployment runDeploymentRoot="11_DESKTOP-LF14EJ7_2026-12-10_18_09_35" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="2ec53302-984b-4519-82ce-a02088d2abf7" testId="0ee3304e-19f2-076a-17e8-52002e80f069" testName="ChannelApp.Tests.UnitTests.UT_05_SqlitePragmaInterceptor_Foreign_Key_And_WAL_Mode" computerName="DESKTOP-LF14EJ7" duration="00:00:00.4250939" startTime="2026-12-10T18:09:35.2019995+05:00" endTime="2026-12-10T18:09:35.2019997+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2ec53302-984b-4519-82ce-a02088d2abf7" />
+    <UnitTestResult executionId="93a7dc09-ba1f-4bb7-9937-efb14c5d59b5" testId="324021ca-9936-a7a0-1c67-89409e08d3ee" testName="ChannelApp.Tests.UnitTests.UT_04_Table_QR_Code_Token_Validation" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0062579" startTime="2026-12-10T18:09:34.7671842+05:00" endTime="2026-12-10T18:09:34.7672109+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="93a7dc09-ba1f-4bb7-9937-efb14c5d59b5" />
+    <UnitTestResult executionId="0f35e2f7-38d6-4ab9-969f-2fef57c4a518" testId="75a53eec-61ad-276c-ff2c-25a8fab9eb25" testName="ChannelApp.Tests.UnitTests.UT_03_Order_Status_Unidirectional_State_Transition_Matrix" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0068295" startTime="2026-12-10T18:09:34.7755275+05:00" endTime="2026-12-10T18:09:34.7755278+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0f35e2f7-38d6-4ab9-969f-2fef57c4a518" />
+    <UnitTestResult executionId="b2801f6d-c291-4cfa-88b7-a0be8532d1b9" testId="c863a000-5788-8642-7335-54fe2a3cf89d" testName="ChannelApp.Tests.IntegrationTests.IT_05_Unprocessable_Entity_On_Invalid_Menu_Item_Or_Inactive_Table_Order" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0511002" startTime="2026-12-10T18:09:35.6428516+05:00" endTime="2026-12-10T18:09:35.6428517+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b2801f6d-c291-4cfa-88b7-a0be8532d1b9" />
+    <UnitTestResult executionId="ac91c11e-684e-4b46-b629-382e8e8274ba" testId="d2734361-49bd-ba56-3a49-7734189c42f5" testName="ChannelApp.Tests.IntegrationTests.IT_01_Register_Cafe_Table_Success_Contract" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0032453" startTime="2026-12-10T18:09:35.7673521+05:00" endTime="2026-12-10T18:09:35.7673522+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ac91c11e-684e-4b46-b629-382e8e8274ba" />
+    <UnitTestResult executionId="20faafb4-8892-4a33-b7cb-31d72fb8dd66" testId="984b9cfa-f0a3-79d3-dbd8-305eb94af47c" testName="ChannelApp.Tests.UnitTests.UT_06_Customer_Name_Unicode_Scalar_Length_Sanitization" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0003548" startTime="2026-12-10T18:09:34.7767181+05:00" endTime="2026-12-10T18:09:34.7767183+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="20faafb4-8892-4a33-b7cb-31d72fb8dd66" />
+    <UnitTestResult executionId="26382227-803c-4fde-bd8f-545d64324d85" testId="46d54f0f-a3d3-c826-1014-3e0805f7bd77" testName="ChannelApp.Tests.IntegrationTests.IT_04_Conflict_Rejection_On_Duplicate_Table_Number_Or_QR_Token" computerName="DESKTOP-LF14EJ7" duration="00:00:00.8313652" startTime="2026-12-10T18:09:35.5911718+05:00" endTime="2026-12-10T18:09:35.5911720+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="26382227-803c-4fde-bd8f-545d64324d85" />
+    <UnitTestResult executionId="78408b55-7fea-4b08-95b6-68cd906fb3d9" testId="4408eda9-6cf2-7fe5-5a02-a810351616da" testName="ChannelApp.Tests.IntegrationTests.IT_06_Health_Check_Endpoint_Diagnostic_Verification" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0153910" startTime="2026-12-10T18:09:35.6583337+05:00" endTime="2026-12-10T18:09:35.6583342+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="78408b55-7fea-4b08-95b6-68cd906fb3d9" />
+    <UnitTestResult executionId="b3fd05e8-2ad3-4558-a6e0-fcc6aa680c43" testId="80a81609-c411-d36e-037b-c303333375af" testName="ChannelApp.Tests.UnitTests.UT_01_OrderItem_Quantity_Boundary_Enforcement" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0007354" startTime="2026-12-10T18:09:34.7763243+05:00" endTime="2026-12-10T18:09:34.7763246+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b3fd05e8-2ad3-4558-a6e0-fcc6aa680c43" />
+    <UnitTestResult executionId="0e576493-50fa-42e2-9d3e-bf41fcc766e8" testId="fd54ff1f-6907-c728-de87-16f3d9bd806f" testName="ChannelApp.Tests.IntegrationTests.IT_03_Place_Order_Via_QR_Scan_Checkout_Success" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0935260" startTime="2026-12-10T18:09:35.7640231+05:00" endTime="2026-12-10T18:09:35.7640233+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0e576493-50fa-42e2-9d3e-bf41fcc766e8" />
+    <UnitTestResult executionId="382602b8-f968-4b3d-a7ac-16466ea7d95d" testId="84a3b86b-940e-a933-5be5-b81714b274d4" testName="ChannelApp.Tests.UnitTests.UT_02_MenuItem_Price_Precision_And_Positive_Value_Rule" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0017666" startTime="2026-12-10T18:09:34.7699256+05:00" endTime="2026-12-10T18:09:34.7699258+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="382602b8-f968-4b3d-a7ac-16466ea7d95d" />
+    <UnitTestResult executionId="cdc1c569-0b51-48c2-9a0e-4e7e3908c31c" testId="8d96ca9e-d9da-e7b6-42ee-14e8768189cb" testName="ChannelApp.Tests.IntegrationTests.IT_02_Get_Table_By_QR_Code_Resolution_Success" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0119779" startTime="2026-12-10T18:09:35.6750414+05:00" endTime="2026-12-10T18:09:35.6750415+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cdc1c569-0b51-48c2-9a0e-4e7e3908c31c" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="ChannelApp.Tests.UnitTests.UT_06_Customer_Name_Unicode_Scalar_Length_Sanitization" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\project_21_a57da0\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="984b9cfa-f0a3-79d3-dbd8-305eb94af47c">
+      <Execution id="20faafb4-8892-4a33-b7cb-31d72fb8dd66" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.UnitTests" name="UT_06_Customer_Name_Unicode_Scalar_Length_Sanitization" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.UnitTests.UT_04_Table_QR_Code_Token_Validation" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\project_21_a57da0\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="324021ca-9936-a7a0-1c67-89409e08d3ee">
+      <Execution id="93a7dc09-ba1f-4bb7-9937-efb14c5d59b5" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.UnitTests" name="UT_04_Table_QR_Code_Token_Validation" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.IntegrationTests.IT_01_Register_Cafe_Table_Success_Contract" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\project_21_a57da0\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="d2734361-49bd-ba56-3a49-7734189c42f5">
+      <Execution id="ac91c11e-684e-4b46-b629-382e8e8274ba" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.IntegrationTests" name="IT_01_Register_Cafe_Table_Success_Contract" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.UnitTests.UT_03_Order_Status_Unidirectional_State_Transition_Matrix" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\project_21_a57da0\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="75a53eec-61ad-276c-ff2c-25a8fab9eb25">
+      <Execution id="0f35e2f7-38d6-4ab9-969f-2fef57c4a518" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.UnitTests" name="UT_03_Order_Status_Unidirectional_State_Transition_Matrix" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.IntegrationTests.IT_05_Unprocessable_Entity_On_Invalid_Menu_Item_Or_Inactive_Table_Order" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\project_21_a57da0\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="c863a000-5788-8642-7335-54fe2a3cf89d">
+      <Execution id="b2801f6d-c291-4cfa-88b7-a0be8532d1b9" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.IntegrationTests" name="IT_05_Unprocessable_Entity_On_Invalid_Menu_Item_Or_Inactive_Table_Order" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.IntegrationTests.IT_04_Conflict_Rejection_On_Duplicate_Table_Number_Or_QR_Token" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\project_21_a57da0\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="46d54f0f-a3d3-c826-1014-3e0805f7bd77">
+      <Execution id="26382227-803c-4fde-bd8f-545d64324d85" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.IntegrationTests" name="IT_04_Conflict_Rejection_On_Duplicate_Table_Number_Or_QR_Token" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.IntegrationTests.IT_06_Health_Check_Endpoint_Diagnostic_Verification" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\project_21_a57da0\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="4408eda9-6cf2-7fe5-5a02-a810351616da">
+      <Execution id="78408b55-7fea-4b08-95b6-68cd906fb3d9" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.IntegrationTests" name="IT_06_Health_Check_Endpoint_Diagnostic_Verification" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.IntegrationTests.IT_03_Place_Order_Via_QR_Scan_Checkout_Success" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\project_21_a57da0\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="fd54ff1f-6907-c728-de87-16f3d9bd806f">
+      <Execution id="0e576493-50fa-42e2-9d3e-bf41fcc766e8" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.IntegrationTests" name="IT_03_Place_Order_Via_QR_Scan_Checkout_Success" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.IntegrationTests.IT_02_Get_Table_By_QR_Code_Resolution_Success" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\project_21_a57da0\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="8d96ca9e-d9da-e7b6-42ee-14e8768189cb">
+      <Execution id="cdc1c569-0b51-48c2-9a0e-4e7e3908c31c" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.IntegrationTests" name="IT_02_Get_Table_By_QR_Code_Resolution_Success" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.UnitTests.UT_05_SqlitePragmaInterceptor_Foreign_Key_And_WAL_Mode" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\project_21_a57da0\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="0ee3304e-19f2-076a-17e8-52002e80f069">
+      <Execution id="2ec53302-984b-4519-82ce-a02088d2abf7" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.UnitTests" name="UT_05_SqlitePragmaInterceptor_Foreign_Key_And_WAL_Mode" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.UnitTests.UT_01_OrderItem_Quantity_Boundary_Enforcement" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\project_21_a57da0\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="80a81609-c411-d36e-037b-c303333375af">
+      <Execution id="b3fd05e8-2ad3-4558-a6e0-fcc6aa680c43" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.UnitTests" name="UT_01_OrderItem_Quantity_Boundary_Enforcement" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.UnitTests.UT_02_MenuItem_Price_Precision_And_Positive_Value_Rule" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\project_21_a57da0\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="84a3b86b-940e-a933-5be5-b81714b274d4">
+      <Execution id="382602b8-f968-4b3d-a7ac-16466ea7d95d" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.UnitTests" name="UT_02_MenuItem_Price_Precision_And_Positive_Value_Rule" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="0ee3304e-19f2-076a-17e8-52002e80f069" executionId="2ec53302-984b-4519-82ce-a02088d2abf7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="324021ca-9936-a7a0-1c67-89409e08d3ee" executionId="93a7dc09-ba1f-4bb7-9937-efb14c5d59b5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="75a53eec-61ad-276c-ff2c-25a8fab9eb25" executionId="0f35e2f7-38d6-4ab9-969f-2fef57c4a518" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c863a000-5788-8642-7335-54fe2a3cf89d" executionId="b2801f6d-c291-4cfa-88b7-a0be8532d1b9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d2734361-49bd-ba56-3a49-7734189c42f5" executionId="ac91c11e-684e-4b46-b629-382e8e8274ba" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="984b9cfa-f0a3-79d3-dbd8-305eb94af47c" executionId="20faafb4-8892-4a33-b7cb-31d72fb8dd66" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="46d54f0f-a3d3-c826-1014-3e0805f7bd77" executionId="26382227-803c-4fde-bd8f-545d64324d85" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4408eda9-6cf2-7fe5-5a02-a810351616da" executionId="78408b55-7fea-4b08-95b6-68cd906fb3d9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="80a81609-c411-d36e-037b-c303333375af" executionId="b3fd05e8-2ad3-4558-a6e0-fcc6aa680c43" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fd54ff1f-6907-c728-de87-16f3d9bd806f" executionId="0e576493-50fa-42e2-9d3e-bf41fcc766e8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="84a3b86b-940e-a933-5be5-b81714b274d4" executionId="382602b8-f968-4b3d-a7ac-16466ea7d95d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8d96ca9e-d9da-e7b6-42ee-14e8768189cb" executionId="cdc1c569-0b51-48c2-9a0e-4e7e3908c31c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="12" executed="12" passed="12" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.3.1+6b60a9e56a (64-bit .NET 8.0.34)&#xD;
+[xUnit.net 00:00:00.10]   Discovering: channel-app.Tests&#xD;
+[xUnit.net 00:00:00.12]   Discovered:  channel-app.Tests&#xD;
+[xUnit.net 00:00:00.12]   Starting:    channel-app.Tests&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "tables" AS "t"&#xD;
+          WHERE "t"."TableNumber" = 'SEED-T01')&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "menu_items" AS "m"&#xD;
+          WHERE "m"."Name" = 'Seed Espresso')&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@__tableNumber_0='?' (Size = 14), @__qrCodeToken_1='?' (Size = 44)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "t"."Id", "t"."CreatedAt", "t"."IsActive", "t"."LocationDescription", "t"."QrCodeToken", "t"."TableNumber", "t"."UpdatedAt"&#xD;
+      FROM "tables" AS "t"&#xD;
+      WHERE "t"."TableNumber" = @__tableNumber_0 OR "t"."QrCodeToken" = @__qrCodeToken_1&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Boolean), @p2='?' (Size = 5), @p3='?' (Size = 44), @p4='?' (Size = 14), @p5='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "tables" ("CreatedAt", "IsActive", "LocationDescription", "QrCodeToken", "TableNumber", "UpdatedAt")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@__tableNumber_0='?' (Size = 14), @__qrCodeToken_1='?' (Size = 44)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "t"."Id", "t"."CreatedAt", "t"."IsActive", "t"."LocationDescription", "t"."QrCodeToken", "t"."TableNumber", "t"."UpdatedAt"&#xD;
+      FROM "tables" AS "t"&#xD;
+      WHERE "t"."TableNumber" = @__tableNumber_0 OR "t"."QrCodeToken" = @__qrCodeToken_1&#xD;
+      LIMIT 1&#xD;
+fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]&#xD;
+      An unhandled exception has occurred while executing the request.&#xD;
+      System.InvalidOperationException: Table with the same table number or QR code token already exists.&#xD;
+         at ChannelApp.Services.CoffeeService.RegisterTableAsync(CreateTableRequest request, CancellationToken cancellationToken) in D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\Services\CoffeeService.cs:line 27&#xD;
+         at ChannelApp.Controllers.TablesController.RegisterTable(CreateTableRequest request, CancellationToken cancellationToken) in D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\Controllers\TablesController.cs:line 23&#xD;
+         at lambda_method59(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)&#xD;
+         at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@__qrCodeToken_0='?' (Size = 21)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "t0"."Id", "t0"."CreatedAt", "t0"."IsActive", "t0"."LocationDescription", "t0"."QrCodeToken", "t0"."TableNumber", "t0"."UpdatedAt", "o"."Id", "o"."CreatedAt", "o"."CustomerName", "o"."OrderReference", "o"."SpecialInstructions", "o"."Status", "o"."TableId", "o"."TotalAmount", "o"."UpdatedAt"&#xD;
+      FROM (&#xD;
+          SELECT "t"."Id", "t"."CreatedAt", "t"."IsActive", "t"."LocationDescription", "t"."QrCodeToken", "t"."TableNumber", "t"."UpdatedAt"&#xD;
+          FROM "tables" AS "t"&#xD;
+          WHERE "t"."QrCodeToken" = @__qrCodeToken_0&#xD;
+          LIMIT 1&#xD;
+      ) AS "t0"&#xD;
+      LEFT JOIN "orders" AS "o" ON "t0"."Id" = "o"."TableId"&#xD;
+      ORDER BY "t0"."Id"&#xD;
+fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]&#xD;
+      An unhandled exception has occurred while executing the request.&#xD;
+      System.Collections.Generic.KeyNotFoundException: Table with QR token 'non-existent-qr-token' was not found.&#xD;
+         at ChannelApp.Services.CoffeeService.PlaceOrderAsync(CreateOrderRequest request, CancellationToken cancellationToken) in D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\Services\CoffeeService.cs:line 86&#xD;
+         at ChannelApp.Controllers.OrdersController.PlaceOrder(CreateOrderRequest request, CancellationToken cancellationToken) in D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\Project_21_a57da0\channel-app\Controllers\OrdersController.cs:line 23&#xD;
+         at lambda_method159(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)&#xD;
+         at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@__tableNumber_0='?' (Size = 14), @__qrCodeToken_1='?' (Size = 44)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "t"."Id", "t"."CreatedAt", "t"."IsActive", "t"."LocationDescription", "t"."QrCodeToken", "t"."TableNumber", "t"."UpdatedAt"&#xD;
+      FROM "tables" AS "t"&#xD;
+      WHERE "t"."TableNumber" = @__tableNumber_0 OR "t"."QrCodeToken" = @__qrCodeToken_1&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Boolean), @p2='?' (Size = 11), @p3='?' (Size = 44), @p4='?' (Size = 14), @p5='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "tables" ("CreatedAt", "IsActive", "LocationDescription", "QrCodeToken", "TableNumber", "UpdatedAt")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@__qrCodeToken_0='?' (Size = 44)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "t0"."Id", "t0"."CreatedAt", "t0"."IsActive", "t0"."LocationDescription", "t0"."QrCodeToken", "t0"."TableNumber", "t0"."UpdatedAt", "o"."Id", "o"."CreatedAt", "o"."CustomerName", "o"."OrderReference", "o"."SpecialInstructions", "o"."Status", "o"."TableId", "o"."TotalAmount", "o"."UpdatedAt"&#xD;
+      FROM (&#xD;
+          SELECT "t"."Id", "t"."CreatedAt", "t"."IsActive", "t"."LocationDescription", "t"."QrCodeToken", "t"."TableNumber", "t"."UpdatedAt"&#xD;
+          FROM "tables" AS "t"&#xD;
+          WHERE "t"."QrCodeToken" = @__qrCodeToken_0&#xD;
+          LIMIT 1&#xD;
+      ) AS "t0"&#xD;
+      LEFT JOIN "orders" AS "o" ON "t0"."Id" = "o"."TableId"&#xD;
+      ORDER BY "t0"."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@__tableNumber_0='?' (Size = 14), @__qrCodeToken_1='?' (Size = 44)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "t"."Id", "t"."CreatedAt", "t"."IsActive", "t"."LocationDescription", "t"."QrCodeToken", "t"."TableNumber", "t"."UpdatedAt"&#xD;
+      FROM "tables" AS "t"&#xD;
+      WHERE "t"."TableNumber" = @__tableNumber_0 OR "t"."QrCodeToken" = @__qrCodeToken_1&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Boolean), @p2='?' (Size = 9), @p3='?' (Size = 44), @p4='?' (Size = 14), @p5='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "tables" ("CreatedAt", "IsActive", "LocationDescription", "QrCodeToken", "TableNumber", "UpdatedAt")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 6), @p1='?' (DbType = DateTime), @p2='?' (Size = 28), @p3='?', @p4='?' (DbType = Boolean), @p5='?' (Size = 16), @p6='?' (DbType = Decimal), @p7='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "menu_items" ("Category", "CreatedAt", "Description", "ImageUrl", "IsAvailable", "Name", "Price", "UpdatedAt")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@__qrCodeToken_0='?' (Size = 44)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "t0"."Id", "t0"."CreatedAt", "t0"."IsActive", "t0"."LocationDescription", "t0"."QrCodeToken", "t0"."TableNumber", "t0"."UpdatedAt", "o"."Id", "o"."CreatedAt", "o"."CustomerName", "o"."OrderReference", "o"."SpecialInstructions", "o"."Status", "o"."TableId", "o"."TotalAmount", "o"."UpdatedAt"&#xD;
+      FROM (&#xD;
+          SELECT "t"."Id", "t"."CreatedAt", "t"."IsActive", "t"."LocationDescription", "t"."QrCodeToken", "t"."TableNumber", "t"."UpdatedAt"&#xD;
+          FROM "tables" AS "t"&#xD;
+          WHERE "t"."QrCodeToken" = @__qrCodeToken_0&#xD;
+          LIMIT 1&#xD;
+      ) AS "t0"&#xD;
+      LEFT JOIN "orders" AS "o" ON "t0"."Id" = "o"."TableId"&#xD;
+      ORDER BY "t0"."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "m"."Id", "m"."Category", "m"."CreatedAt", "m"."Description", "m"."ImageUrl", "m"."IsAvailable", "m"."Name", "m"."Price", "m"."UpdatedAt"&#xD;
+      FROM "menu_items" AS "m"&#xD;
+      WHERE "m"."Id" = @__p_0&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 13), @p2='?' (Size = 17), @p3='?' (Size = 26), @p4='?' (Size = 7), @p5='?' (DbType = Int32), @p6='?' (DbType = Decimal), @p7='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "orders" ("CreatedAt", "CustomerName", "OrderReference", "SpecialInstructions", "Status", "TableId", "TotalAmount", "UpdatedAt")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p8='?' (DbType = Int32), @p9='?' (DbType = Int32), @p10='?' (DbType = Int32), @p11='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "order_items" ("MenuItemId", "OrderId", "Quantity", "UnitPrice")&#xD;
+      VALUES (@p8, @p9, @p10, @p11)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@__tableNumber_0='?' (Size = 15), @__qrCodeToken_1='?' (Size = 23)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "t"."Id", "t"."CreatedAt", "t"."IsActive", "t"."LocationDescription", "t"."QrCodeToken", "t"."TableNumber", "t"."UpdatedAt"&#xD;
+      FROM "tables" AS "t"&#xD;
+      WHERE "t"."TableNumber" = @__tableNumber_0 OR "t"."QrCodeToken" = @__qrCodeToken_1&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Boolean), @p2='?' (Size = 15), @p3='?' (Size = 23), @p4='?' (Size = 15), @p5='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "tables" ("CreatedAt", "IsActive", "LocationDescription", "QrCodeToken", "TableNumber", "UpdatedAt")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)&#xD;
+      RETURNING "Id";&#xD;
+[xUnit.net 00:00:01.16]   Finished:    channel-app.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
